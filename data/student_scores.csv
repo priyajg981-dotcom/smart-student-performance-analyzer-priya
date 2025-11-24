@@ -1,0 +1,17 @@
+Name,Roll_No,Gender,Subject,Marks,Attendance,Semester
+Priya,101,F,Math,88,92,1
+Priya,101,F,Science,76,92,1
+Amit,102,M,Math,67,85,1
+Amit,102,M,Science,90,85,1
+Sara,103,F,Math,55,80,1
+Sara,103,F,Science,60,80,1
+Rahul,104,M,Math,45,70,1
+Rahul,104,M,Science,50,70,1
+Anita,105,F,Math,95,98,1
+Anita,105,F,Science,89,98,1
+Rohit,106,M,Math,78,88,1
+Rohit,106,M,Science,82,88,1
+Meena,107,F,Math,92,95,1
+Meena,107,F,Science,85,95,1
+Sahil,108,M,Math,58,75,1
+Sahil,108,M,Science,62,75,1
